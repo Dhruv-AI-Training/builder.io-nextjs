@@ -324,6 +324,81 @@
   letter-spacing: -0.32px;
 }
 
+/* Tab Navigation */
+.tabNavigation {
+  display: flex;
+  gap: 0;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #D1D5DB;
+}
+
+.tabButton {
+  padding: 12px 24px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: -0.32px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  position: relative;
+  bottom: -1px;
+}
+
+.tabButton:hover {
+  color: #545F71;
+}
+
+.tabButtonActive {
+  color: #545F71;
+  font-weight: 600;
+  border-bottom-color: #545F71;
+}
+
+/* Users Tab Content */
+.usersTabContent {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.usersTabHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.usersTabTitle {
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 32px;
+  letter-spacing: -0.56px;
+  margin: 0;
+}
+
+.usersTabSubtitle {
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -0.28px;
+  margin: 0;
+}
+
+.usersTableContainer {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #FFF;
+}
+
 /* Responsive adjustments */
 @media (max-width: 1280px) {
   .mainContent {
